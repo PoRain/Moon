@@ -1,0 +1,31 @@
+file(GLOB_RECURSE MOON_SOURCES CONFIGURE_DEPENDS *.cpp *.cc *.c)
+file(GLOB_RECURSE MOON_HEADERS CONFIGURE_DEPENDS *.h *.hpp)
+
+add_library(moon STATIC ${MOON_SOURCES} ${MOON_HEADERS})
+
+target_include_directories(moon
+    PUBLIC
+        $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+        $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
+    PRIVATE:
+        ${CMAKE_CURRENT_SOURCE_DIR}/src
+)
+
+target_link_libraries(moon PUBLIC moon_options)
+
+target_compile_options(moon PRIVATE
+    $<$<OR:$<CXX_COMPILER_ID:GNU>,$<CXX_COMPILER_ID:Clang>>:
+        -Werror
+    >
+)
+
+install(TARGETS moon
+    EXPORT moonTargets
+    ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
+)
+
+install(FILES ${MOON_HEADERS}
+    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/moon
+)
