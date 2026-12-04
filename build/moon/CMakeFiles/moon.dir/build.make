@@ -76,15 +76,15 @@ moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o: moon/CMakeFiles/moon.dir
 moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o: /home/yueshuang/project/Moon/moon/src/moon.not.empty.file.cpp
 moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o: moon/CMakeFiles/moon.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yueshuang/project/Moon/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o"
-	cd /home/yueshuang/project/Moon/build/moon && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o -MF CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o.d -o CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o -c /home/yueshuang/project/Moon/moon/src/moon.not.empty.file.cpp
+	cd /home/yueshuang/project/Moon/build/moon && /usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o -MF CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o.d -o CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o -c /home/yueshuang/project/Moon/moon/src/moon.not.empty.file.cpp
 
 moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.i"
-	cd /home/yueshuang/project/Moon/build/moon && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yueshuang/project/Moon/moon/src/moon.not.empty.file.cpp > CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.i
+	cd /home/yueshuang/project/Moon/build/moon && /usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yueshuang/project/Moon/moon/src/moon.not.empty.file.cpp > CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.i
 
 moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.s"
-	cd /home/yueshuang/project/Moon/build/moon && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yueshuang/project/Moon/moon/src/moon.not.empty.file.cpp -o CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.s
+	cd /home/yueshuang/project/Moon/build/moon && /usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yueshuang/project/Moon/moon/src/moon.not.empty.file.cpp -o CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.s
 
 # Object files for target moon
 moon_OBJECTS = \

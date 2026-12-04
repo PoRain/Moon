@@ -76,15 +76,15 @@ tests/CMakeFiles/test_macros.dir/test_macros.cpp.o: tests/CMakeFiles/test_macros
 tests/CMakeFiles/test_macros.dir/test_macros.cpp.o: /home/yueshuang/project/Moon/tests/test_macros.cpp
 tests/CMakeFiles/test_macros.dir/test_macros.cpp.o: tests/CMakeFiles/test_macros.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yueshuang/project/Moon/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object tests/CMakeFiles/test_macros.dir/test_macros.cpp.o"
-	cd /home/yueshuang/project/Moon/build/tests && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/test_macros.dir/test_macros.cpp.o -MF CMakeFiles/test_macros.dir/test_macros.cpp.o.d -o CMakeFiles/test_macros.dir/test_macros.cpp.o -c /home/yueshuang/project/Moon/tests/test_macros.cpp
+	cd /home/yueshuang/project/Moon/build/tests && /usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/test_macros.dir/test_macros.cpp.o -MF CMakeFiles/test_macros.dir/test_macros.cpp.o.d -o CMakeFiles/test_macros.dir/test_macros.cpp.o -c /home/yueshuang/project/Moon/tests/test_macros.cpp
 
 tests/CMakeFiles/test_macros.dir/test_macros.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_macros.dir/test_macros.cpp.i"
-	cd /home/yueshuang/project/Moon/build/tests && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yueshuang/project/Moon/tests/test_macros.cpp > CMakeFiles/test_macros.dir/test_macros.cpp.i
+	cd /home/yueshuang/project/Moon/build/tests && /usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yueshuang/project/Moon/tests/test_macros.cpp > CMakeFiles/test_macros.dir/test_macros.cpp.i
 
 tests/CMakeFiles/test_macros.dir/test_macros.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_macros.dir/test_macros.cpp.s"
-	cd /home/yueshuang/project/Moon/build/tests && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yueshuang/project/Moon/tests/test_macros.cpp -o CMakeFiles/test_macros.dir/test_macros.cpp.s
+	cd /home/yueshuang/project/Moon/build/tests && /usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yueshuang/project/Moon/tests/test_macros.cpp -o CMakeFiles/test_macros.dir/test_macros.cpp.s
 
 # Object files for target test_macros
 test_macros_OBJECTS = \

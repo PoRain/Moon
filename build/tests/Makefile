@@ -186,6 +186,20 @@ test_macros/fast:
 	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_macros.dir/build.make tests/CMakeFiles/test_macros.dir/build
 .PHONY : test_macros/fast
 
+# Convenience name for target.
+tests/CMakeFiles/test_mutex.dir/rule:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_mutex.dir/rule
+.PHONY : tests/CMakeFiles/test_mutex.dir/rule
+
+# Convenience name for target.
+test_mutex: tests/CMakeFiles/test_mutex.dir/rule
+.PHONY : test_mutex
+
+# fast build rule for target.
+test_mutex/fast:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_mutex.dir/build.make tests/CMakeFiles/test_mutex.dir/build
+.PHONY : test_mutex/fast
+
 test_macros.o: test_macros.cpp.o
 .PHONY : test_macros.o
 
@@ -210,6 +224,30 @@ test_macros.cpp.s:
 	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_macros.dir/build.make tests/CMakeFiles/test_macros.dir/test_macros.cpp.s
 .PHONY : test_macros.cpp.s
 
+test_mutex.o: test_mutex.cpp.o
+.PHONY : test_mutex.o
+
+# target to build an object file
+test_mutex.cpp.o:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_mutex.dir/build.make tests/CMakeFiles/test_mutex.dir/test_mutex.cpp.o
+.PHONY : test_mutex.cpp.o
+
+test_mutex.i: test_mutex.cpp.i
+.PHONY : test_mutex.i
+
+# target to preprocess a source file
+test_mutex.cpp.i:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_mutex.dir/build.make tests/CMakeFiles/test_mutex.dir/test_mutex.cpp.i
+.PHONY : test_mutex.cpp.i
+
+test_mutex.s: test_mutex.cpp.s
+.PHONY : test_mutex.s
+
+# target to generate assembly for a file
+test_mutex.cpp.s:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_mutex.dir/build.make tests/CMakeFiles/test_mutex.dir/test_mutex.cpp.s
+.PHONY : test_mutex.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -224,9 +262,13 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test"
 	@echo "... test_macros"
+	@echo "... test_mutex"
 	@echo "... test_macros.o"
 	@echo "... test_macros.i"
 	@echo "... test_macros.s"
+	@echo "... test_mutex.o"
+	@echo "... test_mutex.i"
+	@echo "... test_mutex.s"
 .PHONY : help
 
 

@@ -198,6 +198,19 @@ test_macros/fast:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_macros.dir/build.make tests/CMakeFiles/test_macros.dir/build
 .PHONY : test_macros/fast
 
+#=============================================================================
+# Target rules for targets named test_mutex
+
+# Build rule for target.
+test_mutex: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_mutex
+.PHONY : test_mutex
+
+# fast build rule for target.
+test_mutex/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_mutex.dir/build.make tests/CMakeFiles/test_mutex.dir/build
+.PHONY : test_mutex/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -213,6 +226,7 @@ help:
 	@echo "... test"
 	@echo "... moon"
 	@echo "... test_macros"
+	@echo "... test_mutex"
 .PHONY : help
 
 
