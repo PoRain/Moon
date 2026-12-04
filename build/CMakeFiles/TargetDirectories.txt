@@ -13,6 +13,7 @@
 /home/yueshuang/project/Moon/build/moon/CMakeFiles/install.dir
 /home/yueshuang/project/Moon/build/moon/CMakeFiles/install/local.dir
 /home/yueshuang/project/Moon/build/moon/CMakeFiles/install/strip.dir
+/home/yueshuang/project/Moon/build/tests/CMakeFiles/test_macros.dir
 /home/yueshuang/project/Moon/build/tests/CMakeFiles/test.dir
 /home/yueshuang/project/Moon/build/tests/CMakeFiles/edit_cache.dir
 /home/yueshuang/project/Moon/build/tests/CMakeFiles/rebuild_cache.dir

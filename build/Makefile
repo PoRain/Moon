@@ -185,6 +185,19 @@ moon/fast:
 	$(MAKE) $(MAKESILENT) -f moon/CMakeFiles/moon.dir/build.make moon/CMakeFiles/moon.dir/build
 .PHONY : moon/fast
 
+#=============================================================================
+# Target rules for targets named test_macros
+
+# Build rule for target.
+test_macros: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_macros
+.PHONY : test_macros
+
+# fast build rule for target.
+test_macros/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_macros.dir/build.make tests/CMakeFiles/test_macros.dir/build
+.PHONY : test_macros/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -199,6 +212,7 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test"
 	@echo "... moon"
+	@echo "... test_macros"
 .PHONY : help
 
 

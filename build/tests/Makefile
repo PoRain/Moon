@@ -172,6 +172,44 @@ depend:
 	cd /home/yueshuang/project/Moon/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
+# Convenience name for target.
+tests/CMakeFiles/test_macros.dir/rule:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_macros.dir/rule
+.PHONY : tests/CMakeFiles/test_macros.dir/rule
+
+# Convenience name for target.
+test_macros: tests/CMakeFiles/test_macros.dir/rule
+.PHONY : test_macros
+
+# fast build rule for target.
+test_macros/fast:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_macros.dir/build.make tests/CMakeFiles/test_macros.dir/build
+.PHONY : test_macros/fast
+
+test_macros.o: test_macros.cpp.o
+.PHONY : test_macros.o
+
+# target to build an object file
+test_macros.cpp.o:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_macros.dir/build.make tests/CMakeFiles/test_macros.dir/test_macros.cpp.o
+.PHONY : test_macros.cpp.o
+
+test_macros.i: test_macros.cpp.i
+.PHONY : test_macros.i
+
+# target to preprocess a source file
+test_macros.cpp.i:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_macros.dir/build.make tests/CMakeFiles/test_macros.dir/test_macros.cpp.i
+.PHONY : test_macros.cpp.i
+
+test_macros.s: test_macros.cpp.s
+.PHONY : test_macros.s
+
+# target to generate assembly for a file
+test_macros.cpp.s:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_macros.dir/build.make tests/CMakeFiles/test_macros.dir/test_macros.cpp.s
+.PHONY : test_macros.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -185,6 +223,10 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... test"
+	@echo "... test_macros"
+	@echo "... test_macros.o"
+	@echo "... test_macros.i"
+	@echo "... test_macros.s"
 .PHONY : help
 
 

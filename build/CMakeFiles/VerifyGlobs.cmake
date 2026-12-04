@@ -23,7 +23,7 @@ endif()
 # MOON_SOURCES at moon/CMakeLists.txt:1 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/yueshuang/project/Moon/moon/*.cpp")
 set(OLD_GLOB
-  "/home/yueshuang/project/Moon/moon/src/test.cpp"
+  "/home/yueshuang/project/Moon/moon/src/moon.not.empty.file.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
@@ -33,6 +33,7 @@ endif()
 # MOON_HEADERS at moon/CMakeLists.txt:2 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/yueshuang/project/Moon/moon/*.h")
 set(OLD_GLOB
+  "/home/yueshuang/project/Moon/moon/include/moon/macros.h"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")

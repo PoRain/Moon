@@ -14,13 +14,13 @@ target_compile_options(moon_options INTERFACE
     >
 )
 
-target_compile_options(moon_options INTERFACE
+target_link_options(moon_options INTERFACE
     $<$<AND:$<PLATFORM_ID:Linux>,$<OR:$<CXX_COMPILER_ID:GNU>,$<CXX_COMPILER_ID:Clang>>>:
         -rdynamic
     >
 )
 
-target_compile_options(moon_options INTERFACE
+target_compile_definitions(moon_options INTERFACE
     $<$<CONFIG:Debug>:MOON_DEBUG>
 )
 

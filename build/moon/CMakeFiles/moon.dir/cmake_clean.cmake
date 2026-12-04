@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/moon.dir/src/test.cpp.o"
-  "CMakeFiles/moon.dir/src/test.cpp.o.d"
+  "CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o"
+  "CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o.d"
   "libmoon.a"
   "libmoon.pdb"
 )

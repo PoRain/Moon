@@ -186,29 +186,29 @@ moon/fast:
 	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f moon/CMakeFiles/moon.dir/build.make moon/CMakeFiles/moon.dir/build
 .PHONY : moon/fast
 
-src/test.o: src/test.cpp.o
-.PHONY : src/test.o
+src/moon.not.empty.file.o: src/moon.not.empty.file.cpp.o
+.PHONY : src/moon.not.empty.file.o
 
 # target to build an object file
-src/test.cpp.o:
-	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f moon/CMakeFiles/moon.dir/build.make moon/CMakeFiles/moon.dir/src/test.cpp.o
-.PHONY : src/test.cpp.o
+src/moon.not.empty.file.cpp.o:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f moon/CMakeFiles/moon.dir/build.make moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o
+.PHONY : src/moon.not.empty.file.cpp.o
 
-src/test.i: src/test.cpp.i
-.PHONY : src/test.i
+src/moon.not.empty.file.i: src/moon.not.empty.file.cpp.i
+.PHONY : src/moon.not.empty.file.i
 
 # target to preprocess a source file
-src/test.cpp.i:
-	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f moon/CMakeFiles/moon.dir/build.make moon/CMakeFiles/moon.dir/src/test.cpp.i
-.PHONY : src/test.cpp.i
+src/moon.not.empty.file.cpp.i:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f moon/CMakeFiles/moon.dir/build.make moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.i
+.PHONY : src/moon.not.empty.file.cpp.i
 
-src/test.s: src/test.cpp.s
-.PHONY : src/test.s
+src/moon.not.empty.file.s: src/moon.not.empty.file.cpp.s
+.PHONY : src/moon.not.empty.file.s
 
 # target to generate assembly for a file
-src/test.cpp.s:
-	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f moon/CMakeFiles/moon.dir/build.make moon/CMakeFiles/moon.dir/src/test.cpp.s
-.PHONY : src/test.cpp.s
+src/moon.not.empty.file.cpp.s:
+	cd /home/yueshuang/project/Moon/build && $(MAKE) $(MAKESILENT) -f moon/CMakeFiles/moon.dir/build.make moon/CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.s
+.PHONY : src/moon.not.empty.file.cpp.s
 
 # Help Target
 help:
@@ -224,9 +224,9 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test"
 	@echo "... moon"
-	@echo "... src/test.o"
-	@echo "... src/test.i"
-	@echo "... src/test.s"
+	@echo "... src/moon.not.empty.file.o"
+	@echo "... src/moon.not.empty.file.i"
+	@echo "... src/moon.not.empty.file.s"
 .PHONY : help
 
 

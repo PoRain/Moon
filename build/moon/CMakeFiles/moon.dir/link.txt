@@ -1,2 +1,2 @@
-/usr/bin/ar qc libmoon.a CMakeFiles/moon.dir/src/test.cpp.o
+/usr/bin/ar qc libmoon.a CMakeFiles/moon.dir/src/moon.not.empty.file.cpp.o
 /usr/bin/ranlib libmoon.a
