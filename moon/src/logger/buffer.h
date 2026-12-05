@@ -1,11 +1,15 @@
 #ifndef MOON_SRC_LOGGER_BUFFER_H
 #define MOON_SRC_LOGGER_BUFFER_H
 
+#include <array>
+#include <charconv>
 #include <cstddef>
 #include <cstring>
 #include <streambuf>
 #include <string_view>
 #include <vector>
+
+#include <moon/macros.h>
 namespace moon::detail {
 
 template<std::size_t INLINE_CAPACITY>
@@ -35,6 +39,14 @@ public:
 
     void append(char data) {
         append(&data, 1);
+    }
+
+    template<std::integral Integer>
+    void append(Integer value) {
+        std::array<char, 24> buffer;
+        const auto result = std::to_chars(buffer.data(), buffer.data() + buffer.size(), value);
+        ASSERT_RETNONE2(result.ec == std::errc(), "trans " << value << " to chars failed.");
+        append(buffer.data(), static_cast<std::size_t>(result.ptr - buffer.data()));
     }
 
     [[nodiscard]] const char* data() const noexcept {
