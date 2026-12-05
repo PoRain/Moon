@@ -17,7 +17,6 @@ struct LogRecordView {
     u64 m_fiberId = 0; // 协程 ID
     std::string_view m_threadName = "";
     std::string_view m_fileName = "";
-    std::string_view m_functionName = "";
     u32 m_line = 0;
 };
 
