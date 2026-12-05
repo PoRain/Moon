@@ -1,0 +1,14 @@
+#ifndef MOON_SRC_LOGGER_BUFFER_CONFIG_H
+#define MOON_SRC_LOGGER_BUFFER_CONFIG_H
+
+#include <cstddef>
+
+namespace moon::detail {
+
+inline constexpr std::size_t LOG_MESSAGE_INLINE_CAPACITY = 128;
+inline constexpr std::size_t PRINTF_FORMAT_INLINE_CAPACITY = 128;
+inline constexpr std::size_t FORMATIED_RECORD_INLINE_CAPACITY = 256;
+
+}
+
+#endif

@@ -1,1 +1,0 @@
-/usr/bin/clang++ -g -rdynamic -Xlinker --dependency-file=CMakeFiles/test_macros.dir/link.d CMakeFiles/test_macros.dir/test_macros.cpp.o -o /home/yueshuang/project/Moon/bin/tests/test_macros  ../moon/libmoon.a
