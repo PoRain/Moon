@@ -1,8 +1,10 @@
 #include <cstdlib>
 #include <moon/macros.h>
-
+#include <moon/types.h>
 #include <limits>
 #include <type_traits>
+
+#include <iostream>
 
 static_assert(sizeof(u8) == 1 && std::is_unsigned_v<u8>);
 static_assert(sizeof(s8) == 1 && std::is_signed_v<s8>);

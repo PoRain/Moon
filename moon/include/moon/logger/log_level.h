@@ -1,7 +1,7 @@
 #ifndef MOON_INCLUDE_MOON_LOGLEVEL_H
 #define MOON_INCLUDE_MOON_LOGLEVEL_H
 
-#include "moon/macros.h"
+#include <moon/types.h>
 #include <string_view>
 
 #include <moon/export.h>

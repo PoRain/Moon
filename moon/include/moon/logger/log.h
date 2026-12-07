@@ -3,7 +3,7 @@
 
 #include "moon/logger/log_level.h"
 #include "moon/logger/logger.h"
-#include "moon/macros.h"
+#include <moon/types.h>
 #include <cstddef>
 #include <moon/export.h>
 #include <ostream>

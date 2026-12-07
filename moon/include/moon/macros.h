@@ -2,20 +2,21 @@
 #define MOON_INCLUDE_MOON_MACROS_H
 
 #include <cassert>
-#include <iostream>
-#include <cstdint>
+
+#include <moon/logger/log.h>
+#include <moon/utils/system_utils.h>
 
 #define MOON_ASSERT(x) \
         if (!(x)) [[unlikely]] \
         { \
-            std::cerr << __FILE__ << ":" << __LINE__ << " ASSERT FAILED: " << #x << "\nStacktrace: to do\n"; \
+            MOON_LOG_FATAL(MOON_LOG_ROOT()) << __FILE__ << ":" << __LINE__ << " ASSERT FAILED: " << #x << "\nStacktrace:\n" << moon::GetBacktrace(); \
             assert(x); \
         }
 
 #define MOON_ASSERT2(x, w) \
         if (!(x)) [[unlikely]] \
         { \
-            std::cerr << __FILE__ << ":" << __LINE__ << " ASSERT " << #x << " failed. [" << w << "].\nStacktrace: to do\n"; \
+            MOON_LOG_FATAL(MOON_LOG_ROOT()) << __FILE__ << ":" << __LINE__ << " ASSERT " << #x << " failed. [" << w << "].\n\nStacktrace:\n" << moon::GetBacktrace(); \
             assert(x); \
         }
 
@@ -83,24 +84,5 @@
             MOON_ASSERT2(x, info); \
             break; \
         } else {}
-
-#define INVALID64 (~0ULL)
-#define INVALID32 0xFFFFFFFF
-#define INVALID16 0xFFFF
-#define INVALID8  0xFF
-
-#define MAX_U64 (~0ULL)
-#define MAX_U32 0xFFFFFFFF
-#define MAX_U16 0xFFFF
-#define MAX_U8  0xFF
-
-using u8 = uint8_t;
-using s8 = int8_t;
-using u16 = uint16_t;
-using s16 = int16_t;
-using u32 = uint32_t;
-using s32 = int32_t;
-using u64 = uint64_t;
-using s64 = int64_t;
 
 #endif
