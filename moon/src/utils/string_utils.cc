@@ -1,5 +1,7 @@
+#include <cstddef>
 #include <moon/utils/string_utils.h>
 #include <moon/macros.h>
+#include <string_view>
 
 namespace moon {
 
@@ -147,8 +149,7 @@ std::string StringUtils::WStringToString(std::wstring_view text) noexcept {
     }
 }
 
-std::wstring StringUtils::StringToWString(std::string_view text) noexcept
-{
+std::wstring StringUtils::StringToWString(std::string_view text) noexcept {
     try
     {
         std::wstring result;
@@ -185,6 +186,43 @@ std::wstring StringUtils::StringToWString(std::string_view text) noexcept
         ASSERT_NOEFFECT2(false, "UTF-8 转换为宽字符串时发生异常");
         return {};
     }
+}
+
+std::string_view StringUtils::Trim(std::string_view text, std::string_view delimiters) noexcept {
+    const std::size_t begin = text.find_first_not_of(delimiters);
+    if (begin == std::string_view::npos) {
+        return {};
+    }
+    const std::size_t end = text.find_last_not_of(delimiters);
+    return text.substr(begin, end - begin + 1);
+}
+
+std::string_view StringUtils::TrimLeft(std::string_view text, std::string_view delimiters) noexcept {
+    const std::size_t begin = text.find_first_not_of(delimiters);
+    if (begin == std::string_view::npos) {
+        return {};
+    }
+    return text.substr(begin);
+}
+
+std::string_view StringUtils::TrimRight(std::string_view text, std::string_view delimiters) noexcept {
+    const std::size_t end = text.find_last_not_of(delimiters);
+    if (end == std::string_view::npos) {
+        return {};
+    }
+    return text.substr(0, end + 1);
+}
+
+std::string StringUtils::Trim(const std::string& text, std::string_view delimiters) noexcept {
+    return std::string(Trim(std::string_view(text), delimiters));
+}
+
+std::string StringUtils::TrimLeft(const std::string& text, std::string_view delimiters)  noexcept {
+    return std::string(TrimLeft(std::string_view(text), delimiters));
+}
+
+std::string StringUtils::TrimRight(const std::string& text, std::string_view delimiters) noexcept {
+    return std::string(TrimRight(std::string_view(text), delimiters));
 }
 
 } // namespace moon
