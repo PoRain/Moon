@@ -82,7 +82,7 @@ moon_init_third_party_submodules()
 function(moon_get_source_revision source_dir output_variable)
     if(Git_FOUND AND EXISTS "${source_dir}/.git")
         execute_process(
-            COMMAND "${GIT_EXECUTABLE}" -C "${souce_dir}" rev-parse HEAD
+            COMMAND "${GIT_EXECUTABLE}" -C "${source_dir}" rev-parse HEAD
             RESULT_VARIABLE revision_result
             OUTPUT_VARIABLE revision
             ERROR_VARIABLE revision_error
