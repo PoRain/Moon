@@ -1,7 +1,9 @@
 cmake_minimum_required(VERSION 3.25)
 
-set(CMAKE_C_COMPILER "/usr/bin/gcc" CACHE FILEPATH "c compiler" FORCE)
-set(CMAKE_CXX_COMPILER "/usr/bin/g++" CACHE FILEPATH "c++ compiler" FORCE)
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    set(CMAKE_C_COMPILER "/usr/bin/gcc" CACHE FILEPATH "c compiler" FORCE)
+    set(CMAKE_CXX_COMPILER "/usr/bin/g++" CACHE FILEPATH "c++ compiler" FORCE)
+endif()
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -31,6 +33,8 @@ set(CMAKE_BUILD_PARALLEL_LEVEL ${JOBS} CACHE STRING "并行编译线程数")
 message(STATUS "Compiler default work jobs: ${CMAKE_BUILD_PARALLEL_LEVEL}")
 
 include(cmake/moonOptions.cmake)
+include(cmake/moonDependencies.cmake)
+include(cmake/functions.cmake)
 
 add_subdirectory(moon)
 if(MOON_BUILD_TESTS)
@@ -40,3 +44,31 @@ endif()
 if(MOON_BUILD_TOOLS)
     add_subdirectory(tools)
 endif()
+
+set(MOON_INSTALL_CMAKEDIR "${CMAKE_INSTALL_LIBDIR}/cmake/moon")
+
+configure_package_config_file(
+    cmake/moonConfig.cmake.in
+    "${CMAKE_CURRENT_BINARY_DIR}/moonConfig.cmake"
+    INSTALL_DESTINATION "${MOON_INSTALL_CMAKEDIR}"
+)
+
+write_basic_package_version_file(
+    "${CMAKE_CURRENT_BINARY_DIR}/moonConfigVersion.cmake"
+    VERSION "${PROJECT_VERSION}"
+    COMPATIBILITY SameMajorVersion
+)
+
+install(
+    FILES
+        "${CMAKE_CURRENT_BINARY_DIR}/moonConfig.cmake"
+        "${CMAKE_CURRENT_BINARY_DIR}/moonConfigVersion.cmake"
+    DESTINATION "${MOON_INSTALL_CMAKEDIR}"
+)
+
+install(
+    EXPORT moonTargets
+    FILE moonTargets.cmake
+    NAMESPACE moon::
+    DESTINATION "${MOON_INSTALL_CMAKEDIR}"
+)

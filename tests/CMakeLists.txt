@@ -5,6 +5,7 @@ file(GLOB MOON_TEST_SOURCES COMFIGURE_DEPENDS
 )
 
 list(SORT MOON_TEST_SOURCES)
+redefine_file_macro("${MOON_TEST_SOURCES}")
 
 find_package(Threads REQUIRED)
 

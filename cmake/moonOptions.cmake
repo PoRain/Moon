@@ -5,6 +5,7 @@ target_compile_options(moon_options INTERFACE
         -Wextra
         -Wpedantic
         -fno-strict-aliasing
+        -Wno-builtin-macro-redefined # 消除 __FILE__ 重定义告警
     >
 )
 
