@@ -85,4 +85,10 @@
             break; \
         } else {}
 
+#define DISALLOW_COPY_AND_MOVE(XX) \
+    XX(const XX&) = delete; \
+    XX& operator=(const XX&) = delete; \
+    XX(XX&&) = delete; \
+    XX& operator=(XX&&) = delete
+    
 #endif

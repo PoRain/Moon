@@ -36,6 +36,7 @@ include(cmake/moonOptions.cmake)
 include(cmake/moonDependencies.cmake)
 include(cmake/functions.cmake)
 
+add_subdirectory(cmake/boost-context)
 add_subdirectory(moon)
 if(MOON_BUILD_TESTS)
     enable_testing()

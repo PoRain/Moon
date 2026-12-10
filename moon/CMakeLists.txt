@@ -26,6 +26,8 @@ endif()
 
 target_link_libraries(moon PUBLIC yaml-cpp::yaml-cpp)
 
+target_link_libraries(moon PUBLIC Boost::context)
+
 add_dependencies(moon moon_third_party_dependencies)
 
 target_compile_options(moon PRIVATE
