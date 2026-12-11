@@ -1,4 +1,5 @@
 #include <moon/logger/log_level.h>
+#include <moon/macros.h>
 
 #include <algorithm>
 
@@ -18,6 +19,7 @@ std::string_view LogLevel::ToString(LogLevel::Level level) noexcept {
 
 LogLevel::Level LogLevel::FromString(std::string_view value) noexcept {
     std::array<char, 6> normalized{};
+    ASSERT_RETVAL(value.size() < normalized.size(), Level::LOG_LV_INFO);
     std::transform(value.begin(), value.end(), normalized.begin(), [](u8 character) {
         return static_cast<s8>(std::toupper(character));
     });
