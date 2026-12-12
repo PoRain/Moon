@@ -90,5 +90,13 @@
     XX& operator=(const XX&) = delete; \
     XX(XX&&) = delete; \
     XX& operator=(XX&&) = delete
+
+#define DISALLOW_COPY(XX) \
+    XX(const XX&) = delete; \
+    XX& operator=(const XX&) = delete; \
+
+#define DISALLOW_MOVE(XX) \
+    XX(XX&&) = delete; \
+    XX& operator=(XX&&) = delete
     
 #endif

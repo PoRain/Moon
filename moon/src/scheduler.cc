@@ -93,6 +93,7 @@ void Scheduler::start() {
     m_autoStop.store(false, std::memory_order_release);
     m_stopping.store(false, std::memory_order_release);
     m_registeredWorkers = 0;
+    m_started = true;
     m_threads.clear();
     m_threads.reserve(m_threadCount);
     try {
