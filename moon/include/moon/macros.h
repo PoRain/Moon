@@ -93,7 +93,7 @@
 
 #define DISALLOW_COPY(XX) \
     XX(const XX&) = delete; \
-    XX& operator=(const XX&) = delete; \
+    XX& operator=(const XX&) = delete \
 
 #define DISALLOW_MOVE(XX) \
     XX(XX&&) = delete; \
