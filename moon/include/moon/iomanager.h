@@ -1,7 +1,7 @@
 #ifndef MOON_INCLUDE_MOON_IOMANAGER_H
 #define MOON_INCLUDE_MOON_IOMANAGER_H
 
-#include "moon/macros.h"
+#include <moon/types.h>
 #include <cstddef>
 #include <functional>
 #include <moon/export.h>

@@ -1,7 +1,7 @@
 #ifndef MOON_INCLUDE_MOON_SCHEDULE_H
 #define MOON_INCLUDE_MOON_SCHEDULE_H
 
-#include "moon/macros.h"
+#include <moon/types.h>
 #include <atomic>
 #include <condition_variable>
 #include <concepts>

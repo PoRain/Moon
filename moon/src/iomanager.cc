@@ -23,7 +23,7 @@
 
 #include <moon/logger/log.h>
 #include <moon/iomanager.h>
-#include <moon/macros.h>
+#include <moon/types.h>
 #include <utility>
 #include <variant>
 

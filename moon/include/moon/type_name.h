@@ -6,7 +6,7 @@
 #include <string_view>
 #include <unistd.h>
 
-namespace detail {
+namespace moon::detail {
 
 template<typename T>
 [[nodiscard]] consteval std::string_view TypeNameProbe() noexcept {
@@ -65,13 +65,13 @@ template<typename T>
 template<typename T>
 inline constexpr std::string_view TYPE_NAME = ExtractTypeName<T>();
 
-} // namespace
+} // namespace moon::detail
 
 namespace moon {
 template<typename T>
 [[nodiscard]] consteval std::string_view TypeName() noexcept {
     return detail::TYPE_NAME<T>;
 }
-}
+} // namespace moon
 
 #endif

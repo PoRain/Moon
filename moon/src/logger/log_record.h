@@ -3,7 +3,7 @@
 
 #include <chrono>
 #include <moon/logger/log_level.h>
-#include <moon/macros.h>
+#include <moon/types.h>
 
 namespace moon::detail {
 

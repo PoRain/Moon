@@ -2,7 +2,9 @@
 #define MOON_INCLUDE_MOON_UTILS_THREAD_UTILS_H
 
 #include "moon/export.h"
-#include "moon/macros.h"
+#include "moon/types.h"
+#include <string>
+#include <string_view>
 namespace moon {
 
 [[nodiscard]] MOON_API u64 GetThreadId() noexcept;
