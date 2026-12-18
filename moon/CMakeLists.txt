@@ -47,3 +47,6 @@ install(TARGETS moon
 install(TARGETS moon_options EXPORT moonTargets)
 
 install(DIRECTORY include/ DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+
+find_package(OpenSSL REQUIRED)
+target_link_libraries(moon PUBLIC OpenSSL::SSL OpenSSL::Crypto)
